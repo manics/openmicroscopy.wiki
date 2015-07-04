@@ -1,1 +1,1 @@
-Welcome to the openmicroscopy wiki!
+# Random notes related to the Open Microscopy Environment
